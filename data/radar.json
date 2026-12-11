@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-10T11:25:59.990339+00:00",
+  "updatedAt": "2026-12-11T04:36:52.297412+00:00",
   "quotes": {
     "2330": {
       "code": "2330",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 2110.0,
-      "change": -150.0,
-      "changePct": -6.637168141592921,
-      "volume": 25142663,
-      "updatedAt": "2026-12-10T11:25:59.662722+00:00"
+      "price": 2025.0,
+      "change": -115.0,
+      "changePct": -5.373831775700935,
+      "volume": 26860364,
+      "updatedAt": "2026-12-11T04:36:51.963577+00:00"
     },
     "2317": {
       "code": "2317",
       "name": "Hon Hai Precision Industry Co., Ltd.",
-      "price": 213.0,
-      "change": -10.0,
-      "changePct": -4.484304932735426,
-      "volume": 25268906,
-      "updatedAt": "2026-12-10T11:25:59.740890+00:00"
+      "price": 208.0,
+      "change": -6.0,
+      "changePct": -2.803738317757009,
+      "volume": 23508201,
+      "updatedAt": "2026-12-11T04:36:52.047063+00:00"
     },
     "2454": {
       "code": "2454",
       "name": "MediaTek Inc.",
-      "price": 3795.0,
-      "change": -55.0,
-      "changePct": -1.4285714285714286,
-      "volume": 6424226,
-      "updatedAt": "2026-12-10T11:25:59.816815+00:00"
+      "price": 3545.0,
+      "change": -180.0,
+      "changePct": -4.832214765100671,
+      "volume": 7748087,
+      "updatedAt": "2026-12-11T04:36:52.136878+00:00"
     },
     "2382": {
       "code": "2382",
       "name": "Quanta Computer Inc.",
-      "price": 268.0,
-      "change": -2.0,
-      "changePct": -0.7407407407407408,
-      "volume": 5953960,
-      "updatedAt": "2026-12-10T11:25:59.912801+00:00"
+      "price": 263.5,
+      "change": 1.5,
+      "changePct": 0.5725190839694656,
+      "volume": 5866577,
+      "updatedAt": "2026-12-11T04:36:52.213951+00:00"
     },
     "3037": {
       "code": "3037",
       "name": "Unimicron Technology Corp.",
-      "price": 671.0,
-      "change": -117.0,
-      "changePct": -14.847715736040609,
-      "volume": 27587888,
-      "updatedAt": "2026-12-10T11:25:59.990042+00:00"
+      "price": 604.0,
+      "change": -106.0,
+      "changePct": -14.929577464788732,
+      "volume": 11216196,
+      "updatedAt": "2026-12-11T04:36:52.296527+00:00"
     }
   }
 }
