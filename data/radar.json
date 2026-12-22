@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-21T18:40:07.550429+00:00",
+  "updatedAt": "2026-12-22T01:01:14.020490+00:00",
   "quotes": {
     "2330": {
       "code": "2330",
       "name": "Taiwan Semiconductor Manufacturing Company Limited",
       "price": 2195.0,
-      "change": 195.0,
-      "changePct": 9.75,
-      "volume": 27674967,
-      "updatedAt": "2026-12-21T18:40:07.115581+00:00"
+      "change": 175.0,
+      "changePct": 8.663366336633663,
+      "volume": null,
+      "updatedAt": "2026-12-22T01:01:13.713767+00:00"
     },
     "2317": {
       "code": "2317",
       "name": "Hon Hai Precision Industry Co., Ltd.",
       "price": 228.0,
-      "change": 22.0,
-      "changePct": 10.679611650485436,
-      "volume": 33233511,
-      "updatedAt": "2026-12-21T18:40:07.212191+00:00"
+      "change": 16.0,
+      "changePct": 7.547169811320755,
+      "volume": null,
+      "updatedAt": "2026-12-22T01:01:13.793741+00:00"
     },
     "2454": {
       "code": "2454",
       "name": "MediaTek Inc.",
       "price": 3830.0,
-      "change": 475.0,
-      "changePct": 14.157973174366617,
-      "volume": 9587838,
-      "updatedAt": "2026-12-21T18:40:07.326462+00:00"
+      "change": 320.0,
+      "changePct": 9.116809116809117,
+      "volume": null,
+      "updatedAt": "2026-12-22T01:01:13.861145+00:00"
     },
     "2382": {
       "code": "2382",
       "name": "Quanta Computer Inc.",
       "price": 285.5,
-      "change": 27.0,
-      "changePct": 10.444874274661508,
-      "volume": 22855629,
-      "updatedAt": "2026-12-21T18:40:07.409378+00:00"
+      "change": 21.5,
+      "changePct": 8.143939393939394,
+      "volume": null,
+      "updatedAt": "2026-12-22T01:01:13.942116+00:00"
     },
     "3037": {
       "code": "3037",
       "name": "Unimicron Technology Corp.",
       "price": 651.0,
-      "change": 87.0,
-      "changePct": 15.425531914893616,
-      "volume": 28316840,
-      "updatedAt": "2026-12-21T18:40:07.549616+00:00"
+      "change": 54.0,
+      "changePct": 9.045226130653267,
+      "volume": null,
+      "updatedAt": "2026-12-22T01:01:14.019808+00:00"
     }
   }
 }
