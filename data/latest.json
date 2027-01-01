@@ -1,226 +1,226 @@
 {
-  "updatedAt": "2026-12-31T22:41:14.442964+00:00",
-  "date": "2026-12-31",
+  "updatedAt": "2027-01-01T03:17:10.260437+00:00",
+  "date": "2027-01-01",
   "dates": [
-    "2026-12-24",
     "2026-12-25",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "branches": {
     "凱基-台北": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "元大-土城永寧": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "國票-敦北法人": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "凱基-松山": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "凱基-虎尾": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "凱基-斗六": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦-虎尾": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦-嘉義": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦-建國": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦-南屯": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦-北港": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "富邦證券": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "凱基證券": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "元大證券": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     },
     "國票證券": {
-      "2026-12-24": [],
       "2026-12-25": [],
       "2026-12-28": [],
       "2026-12-29": [],
       "2026-12-30": [],
-      "2026-12-31": []
+      "2026-12-31": [],
+      "2027-01-01": []
     }
   },
   "errors": {
-    "凱基-台北|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-24&f=2026-12-24",
     "凱基-台北|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-25&f=2026-12-25",
     "凱基-台北|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-28&f=2026-12-28",
     "凱基-台北|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-29&f=2026-12-29",
     "凱基-台北|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-30&f=2026-12-30",
     "凱基-台北|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2026-12-31&f=2026-12-31",
-    "元大-土城永寧|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-24&f=2026-12-24",
+    "凱基-台北|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9268&c=B&e=2027-01-01&f=2027-01-01",
     "元大-土城永寧|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-25&f=2026-12-25",
     "元大-土城永寧|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-28&f=2026-12-28",
     "元大-土城永寧|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-29&f=2026-12-29",
     "元大-土城永寧|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-30&f=2026-12-30",
     "元大-土城永寧|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2026-12-31&f=2026-12-31",
-    "國票-敦北法人|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-24&f=2026-12-24",
+    "元大-土城永寧|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9875&c=B&e=2027-01-01&f=2027-01-01",
     "國票-敦北法人|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-25&f=2026-12-25",
     "國票-敦北法人|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-28&f=2026-12-28",
     "國票-敦北法人|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-29&f=2026-12-29",
     "國票-敦北法人|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-30&f=2026-12-30",
     "國票-敦北法人|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2026-12-31&f=2026-12-31",
-    "凱基-松山|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-24&f=2026-12-24",
+    "國票-敦北法人|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=0037003700390063&c=B&e=2027-01-01&f=2027-01-01",
     "凱基-松山|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-25&f=2026-12-25",
     "凱基-松山|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-28&f=2026-12-28",
     "凱基-松山|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-29&f=2026-12-29",
     "凱基-松山|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-30&f=2026-12-30",
     "凱基-松山|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2026-12-31&f=2026-12-31",
-    "凱基-虎尾|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-24&f=2026-12-24",
+    "凱基-松山|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9217&c=B&e=2027-01-01&f=2027-01-01",
     "凱基-虎尾|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-25&f=2026-12-25",
     "凱基-虎尾|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-28&f=2026-12-28",
     "凱基-虎尾|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-29&f=2026-12-29",
     "凱基-虎尾|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-30&f=2026-12-30",
     "凱基-虎尾|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2026-12-31&f=2026-12-31",
-    "凱基-斗六|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-24&f=2026-12-24",
+    "凱基-虎尾|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9275&c=B&e=2027-01-01&f=2027-01-01",
     "凱基-斗六|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-25&f=2026-12-25",
     "凱基-斗六|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-28&f=2026-12-28",
     "凱基-斗六|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-29&f=2026-12-29",
     "凱基-斗六|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-30&f=2026-12-30",
     "凱基-斗六|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦-虎尾|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-24&f=2026-12-24",
+    "凱基-斗六|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9281&c=B&e=2027-01-01&f=2027-01-01",
     "富邦-虎尾|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-25&f=2026-12-25",
     "富邦-虎尾|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-28&f=2026-12-28",
     "富邦-虎尾|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-29&f=2026-12-29",
     "富邦-虎尾|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-30&f=2026-12-30",
     "富邦-虎尾|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦-嘉義|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦-虎尾|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9697&c=B&e=2027-01-01&f=2027-01-01",
     "富邦-嘉義|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-25&f=2026-12-25",
     "富邦-嘉義|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-28&f=2026-12-28",
     "富邦-嘉義|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-29&f=2026-12-29",
     "富邦-嘉義|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-30&f=2026-12-30",
     "富邦-嘉義|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦-建國|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦-嘉義|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9692&c=B&e=2027-01-01&f=2027-01-01",
     "富邦-建國|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-25&f=2026-12-25",
     "富邦-建國|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-28&f=2026-12-28",
     "富邦-建國|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-29&f=2026-12-29",
     "富邦-建國|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-30&f=2026-12-30",
     "富邦-建國|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦-南屯|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦-建國|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9658&c=B&e=2027-01-01&f=2027-01-01",
     "富邦-南屯|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-25&f=2026-12-25",
     "富邦-南屯|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-28&f=2026-12-28",
     "富邦-南屯|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-29&f=2026-12-29",
     "富邦-南屯|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-30&f=2026-12-30",
     "富邦-南屯|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦-北港|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦-南屯|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9666&c=B&e=2027-01-01&f=2027-01-01",
     "富邦-北港|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-25&f=2026-12-25",
     "富邦-北港|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-28&f=2026-12-28",
     "富邦-北港|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-29&f=2026-12-29",
     "富邦-北港|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-30&f=2026-12-30",
     "富邦-北港|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2026-12-31&f=2026-12-31",
-    "富邦證券|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦-北港|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=0039003600390043&c=B&e=2027-01-01&f=2027-01-01",
     "富邦證券|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-25&f=2026-12-25",
     "富邦證券|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-28&f=2026-12-28",
     "富邦證券|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-29&f=2026-12-29",
     "富邦證券|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-30&f=2026-12-30",
     "富邦證券|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2026-12-31&f=2026-12-31",
-    "凱基證券|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-24&f=2026-12-24",
+    "富邦證券|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9600&b=9600&c=B&e=2027-01-01&f=2027-01-01",
     "凱基證券|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-25&f=2026-12-25",
     "凱基證券|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-28&f=2026-12-28",
     "凱基證券|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-29&f=2026-12-29",
     "凱基證券|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-30&f=2026-12-30",
     "凱基證券|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2026-12-31&f=2026-12-31",
-    "元大證券|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-24&f=2026-12-24",
+    "凱基證券|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9200&b=9200&c=B&e=2027-01-01&f=2027-01-01",
     "元大證券|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-25&f=2026-12-25",
     "元大證券|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-28&f=2026-12-28",
     "元大證券|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-29&f=2026-12-29",
     "元大證券|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-30&f=2026-12-30",
     "元大證券|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2026-12-31&f=2026-12-31",
-    "國票證券|2026-12-24": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-24&f=2026-12-24",
+    "元大證券|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=9800&b=9800&c=B&e=2027-01-01&f=2027-01-01",
     "國票證券|2026-12-25": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-25&f=2026-12-25",
     "國票證券|2026-12-28": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-28&f=2026-12-28",
     "國票證券|2026-12-29": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-29&f=2026-12-29",
     "國票證券|2026-12-30": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-30&f=2026-12-30",
-    "國票證券|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-31&f=2026-12-31"
+    "國票證券|2026-12-31": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2026-12-31&f=2026-12-31",
+    "國票證券|2027-01-01": "410 Client Error: Gone for url: https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgb/zgb0.djhtm?a=7790&b=7790&c=B&e=2027-01-01&f=2027-01-01"
   }
 }
